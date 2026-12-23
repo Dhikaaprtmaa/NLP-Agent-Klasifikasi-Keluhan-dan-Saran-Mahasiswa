@@ -1,0 +1,61 @@
+{
+  "intents": [
+    {
+      "tag": "Fasilitas",
+      "patterns": [
+        "AC rusak",
+        "Wi-Fi lambat",
+        "proyektor mati",
+        "parkiran sempit",
+        "kursi rusak",
+        "toilet kotor"
+      ],
+      "responses": [
+        "Keluhan fasilitas telah dicatat dan diteruskan ke Bagian Sarana & Prasarana (Sarpras)."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Akademik",
+      "patterns": [
+        "jadwal KRS bentrok",
+        "nilai belum keluar",
+        "cuti kuliah",
+        "dosen terlambat",
+        "revisi nilai"
+      ],
+      "responses": [
+        "Keluhan akademik telah dicatat dan diteruskan ke Bagian Akademik & Dosen Wali."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Administrasi",
+      "patterns": [
+        "surat aktif kuliah lama",
+        "pembayaran UKT error",
+        "legalisir",
+        "SIAKAD error",
+        "dispensasi UKT"
+      ],
+      "responses": [
+        "Pengajuan administrasi sedang diproses di Loket Layanan Terpadu / Kemahasiswaan."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "Saran Umum",
+      "patterns": [
+        "tambah menu kantin",
+        "kursi taman",
+        "lampu jalan",
+        "perbanyak stop kontak",
+        "area diskusi"
+      ],
+      "responses": [
+        "Terima kasih atas saran Anda; masukan telah dicatat untuk evaluasi kampus."
+      ],
+      "context_set": ""
+    }
+  ]
+}
